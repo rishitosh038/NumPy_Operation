@@ -15,7 +15,7 @@ This project builds a strong foundation for Data Science, Machine Learning, and 
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - Python
 - NumPy
@@ -33,7 +33,7 @@ Task_Numpy/
 
 ---
 
-## 📌 Features Implemented
+## Features Implemented
 
 ✔ 1D, 2D, and 3D Array Creation  
 ✔ Mathematical Operations  
@@ -46,7 +46,7 @@ Task_Numpy/
 
 ---
 
-## 🔍 Concepts Covered
+## Concepts Covered
 
 ### Array Creation
 - 1D arrays
